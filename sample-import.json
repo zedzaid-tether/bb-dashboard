@@ -1,0 +1,34 @@
+{
+  "submissions": [
+    {
+      "project": "Acme",
+      "title": "IDOR on /api/orders allows reading other users' invoices",
+      "status": "pending",
+      "severity": "high",
+      "submitted_at": "2026-12-22",
+      "url": "https://example.com/security",
+      "notes": "Contoh data — hapus atau ganti dengan submissionmu.",
+      "bounty": null
+    },
+    {
+      "project": "Contoso",
+      "title": "Stored XSS in profile bio",
+      "status": "approved",
+      "severity": "medium",
+      "submitted_at": "2026-12-19",
+      "url": "",
+      "notes": "Contoh data.",
+      "bounty": 500
+    },
+    {
+      "project": "Acme",
+      "title": "Open redirect on /login?next=",
+      "status": "duplicate",
+      "severity": "low",
+      "submitted_at": "2026-12-18",
+      "url": "",
+      "notes": "Contoh data.",
+      "bounty": null
+    }
+  ]
+}
