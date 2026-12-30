@@ -1,0 +1,14 @@
+name: Queue test
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/queue-test.yml'
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Say hi
+        run: echo "runner working"
